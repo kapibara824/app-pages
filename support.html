@@ -3,7 +3,9 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<title>Support</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="kapibaraアプリのサポートページです。よくあるご質問とお問い合わせ窓口をご案内しています。">
+<title>サポート | kapibara</title>
 <style>
 body{
 font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -13,31 +15,112 @@ padding: 0 20px;
 line-height: 1.7;
 }
 h1{border-bottom:1px solid #ddd;padding-bottom:10px;}
+nav{margin-bottom:24px;font-size:0.9em;}
+nav a{margin-right:16px;color:#555;text-decoration:none;}
+nav a:hover{text-decoration:underline;}
+details{border:1px solid #ddd;border-radius:6px;padding:10px 16px;margin-bottom:8px;}
+summary{cursor:pointer;font-weight:bold;list-style:none;padding:4px 0;}
+summary::-webkit-details-marker{display:none;}
+summary::before{content:"▶ ";font-size:0.8em;color:#888;}
+details[open] summary::before{content:"▼ ";}
+details p{margin:8px 0 4px 0;}
 </style>
 </head>
 
 <body>
 
-<h1>Support</h1>
+<nav>
+  <a href="about.html">About</a>
+  <a href="privacy.html">プライバシーポリシー</a>
+  <a href="support.html">サポート</a>
+</nav>
+
+<h1>サポート</h1>
 
 <p>
-アプリに関するお問い合わせは以下までご連絡ください。
+アプリに関するご不明点は、まず以下の FAQ をご確認ください。
+解決しない場合はお問い合わせフォームよりご連絡ください。
 </p>
+
+<h2>よくあるご質問（FAQ）</h2>
+
+<details>
+  <summary>アプリが起動しない・クラッシュする</summary>
+  <p>
+    以下の手順をお試しください。
+  </p>
+  <ol>
+    <li>アプリを一度完全に終了し、再度起動する</li>
+    <li>端末を再起動する</li>
+    <li>App Store / Google Play からアプリを最新バージョンにアップデートする</li>
+    <li>アプリをアンインストールし、再インストールする（※データが削除される場合があります）</li>
+  </ol>
+  <p>上記を試しても改善しない場合はお問い合わせください。OS バージョンと端末モデルをお知らせいただけると対応がスムーズです。</p>
+</details>
+
+<details>
+  <summary>広告が頻繁に表示される</summary>
+  <p>
+    広告の表示頻度はシステムにより自動制御されています。
+    広告の表示をオプトアウトしたい場合は、端末の設定から広告識別子のリセットまたは
+    パーソナライズ広告の無効化が可能です。
+  </p>
+  <ul>
+    <li><strong>iOS:</strong> 設定 → プライバシーとセキュリティ → トラッキング</li>
+    <li><strong>Android:</strong> 設定 → Google → 広告</li>
+  </ul>
+</details>
+
+<details>
+  <summary>収集したデータの削除・開示を請求したい</summary>
+  <p>
+    個人情報の開示・訂正・削除・利用停止をご希望の場合は、
+    下記メールアドレスまでご連絡ください。ご本人確認の上、
+    法令の定める範囲内で対応いたします。
+    詳細は<a href="privacy.html">プライバシーポリシー</a>の「お客様の権利」もご参照ください。
+  </p>
+</details>
+
+<details>
+  <summary>アプリの機能に関する要望・改善提案をしたい</summary>
+  <p>
+    ご意見・ご要望はいつでも歓迎しています。
+    下記メールアドレスまでお気軽にご連絡ください。
+    すべてのご要望に対応できるとは限りませんが、開発の参考にさせていただきます。
+  </p>
+</details>
+
+<details>
+  <summary>対応OS・動作環境を教えてほしい</summary>
+  <p>
+    各アプリの対応OSバージョンはApp Store / Google Playのアプリページをご確認ください。
+    原則として最新のメジャーバージョンおよびその一つ前のバージョンをサポート対象としています。
+  </p>
+</details>
 
 <h2>お問い合わせ</h2>
 
 <p>
-Email: app@kapibara.net
+FAQ で解決しない場合は、以下の窓口までご連絡ください。
 </p>
 
 <p>
-通常2〜3営業日以内に返信いたします。
+Email: <a href="mailto:app@kapibara.net">app@kapibara.net</a><br>
+対応時間: 平日（営業日）9:00〜18:00（日本時間）<br>
+回答目安: 2〜3 営業日以内
 </p>
 
 <p>
-© 2026 kapibara
+お問い合わせの際は、以下の情報をお知らせいただけると対応がスムーズです。
 </p>
+<ul>
+  <li>アプリ名・バージョン</li>
+  <li>端末の種類・OS バージョン</li>
+  <li>問題の内容と再現手順</li>
+</ul>
+
+<p>© <span id="year"></span> kapibara</p>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 
 </body>
 </html>
-

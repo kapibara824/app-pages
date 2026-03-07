@@ -3,7 +3,9 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<title>Privacy Policy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="kapibaraが提供するモバイルアプリのプライバシーポリシーです。収集する情報・利用目的・第三者提供・お客様の権利について説明しています。">
+<title>プライバシーポリシー | kapibara</title>
 <style>
 body{
 font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -13,73 +15,187 @@ padding: 0 20px;
 line-height: 1.7;
 }
 h1{border-bottom:1px solid #ddd;padding-bottom:10px;}
+nav{margin-bottom:24px;font-size:0.9em;}
+nav a{margin-right:16px;color:#555;text-decoration:none;}
+nav a:hover{text-decoration:underline;}
+table{border-collapse:collapse;width:100%;margin:12px 0;}
+table th,table td{border:1px solid #ddd;padding:8px 12px;text-align:left;font-size:0.95em;}
+table th{background:#f5f5f5;}
 </style>
 </head>
 
 <body>
 
-<h1>Privacy Policy</h1>
+<nav>
+  <a href="about.html">About</a>
+  <a href="privacy.html">プライバシーポリシー</a>
+  <a href="support.html">サポート</a>
+</nav>
+
+<h1>プライバシーポリシー</h1>
 
 <p>最終更新日: 2026年3月5日</p>
 
 <p>
-本プライバシーポリシーは、当開発者が提供するモバイルアプリ（以下「本アプリ」）における
-ユーザー情報の取扱いについて説明するものです。
+kapibara（以下「当開発者」）は、提供するモバイルアプリ（以下「本アプリ」）における
+ユーザー情報の取扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」）を定めます。
+本アプリをご利用いただく前に、必ずお読みください。
 </p>
 
-<h2>1. 取得する情報</h2>
-<p>本アプリでは以下の情報を取得する場合があります。</p>
+<h2>1. 事業者情報</h2>
+<p>
+名称: kapibara<br>
+お問い合わせ窓口: <a href="mailto:app@kapibara.net">app@kapibara.net</a>
+</p>
+
+<h2>2. 取得する情報</h2>
+<p>本アプリでは、以下の情報を取得する場合があります。</p>
 <ul>
-<li>デバイス情報</li>
-<li>広告識別子（IDFAなど）</li>
-<li>アプリの利用状況</li>
-<li>IPアドレス</li>
+  <li>デバイス情報（OS種別・バージョン、端末モデル名など）</li>
+  <li>広告識別子（IDFA／GAID）</li>
+  <li>アプリの利用状況・操作ログ</li>
+  <li>IPアドレス</li>
+  <li>クラッシュレポート・エラーログ</li>
 </ul>
-
-<h2>2. 広告について</h2>
 <p>
-本アプリでは第三者配信の広告サービスを利用する場合があります。
-広告配信事業者はユーザーの興味に応じた広告を表示するため、
-広告識別子などの情報を使用する場合があります。
+本アプリは、氏名・住所・電話番号・クレジットカード番号などの直接的な個人識別情報を収集しません。
 </p>
-
 <p>
-Googleの広告に関するポリシーについては以下をご確認ください。<br>
-<a href="https://policies.google.com/technologies/ads" target="_blank">
-https://policies.google.com/technologies/ads
-</a>
+本アプリはウェブビュー（WebView）を使用しておらず、Cookieを直接使用しません。
+ただし、組み込まれた第三者SDK（下記「5. 利用する第三者サービス」参照）が内部でCookieまたは
+類似の技術を使用する場合があります。
 </p>
 
 <h2>3. 情報の利用目的</h2>
 <ul>
-<li>広告配信のため</li>
-<li>アプリの改善</li>
-<li>不具合の分析</li>
+  <li>ユーザーの興味・関心に合わせた広告の配信</li>
+  <li>アプリの品質改善・新機能の開発</li>
+  <li>不具合・クラッシュの分析および修正</li>
+  <li>利用状況の集計・統計分析（個人を特定しない形式）</li>
 </ul>
 
-<h2>4. 第三者提供</h2>
+<h2>4. 広告と広告識別子（IDFA）について</h2>
 <p>
-法令に基づく場合を除き、個人を特定できる情報を第三者へ提供することはありません。
+本アプリでは、第三者配信の広告サービスを利用しています。
+広告配信事業者は、ユーザーの興味に応じた広告（インタレストベース広告）を表示するため、
+広告識別子（IDFA／GAID）などの情報を使用する場合があります。
+</p>
+<p>
+<strong>iOS をご利用の方へ（App Tracking Transparency）:</strong><br>
+iOS 14.5 以降、本アプリは起動時に「アプリトラッキングの透明性（ATT）」に基づく
+トラッキング許可の確認ダイアログを表示します。
+許可いただいた場合に限り、IDFA を広告目的で使用します。
+許可しない場合も本アプリのすべての機能をご利用いただけますが、
+表示される広告がユーザーの興味と合致しない場合があります。
+</p>
+<p>
+<strong>Android をご利用の方へ:</strong><br>
+Android の設定から「広告」→「広告IDのリセット」または「広告のパーソナライズをオプトアウト」
+を選択することで、インタレストベース広告を無効にすることができます。
 </p>
 
-<h2>5. 免責事項</h2>
+<h2>5. 利用する第三者サービス</h2>
 <p>
-本アプリからリンク等により他サイトへ移動した場合、
-移動先サイトで提供される情報やサービスについて一切の責任を負いません。
+本アプリは以下の第三者サービスのSDKを組み込んでいます。各社のプライバシーポリシーもあわせてご確認ください。
+</p>
+<table>
+  <tr>
+    <th>サービス名</th>
+    <th>運営会社</th>
+    <th>利用目的</th>
+    <th>プライバシーポリシー</th>
+  </tr>
+  <tr>
+    <td>Google AdMob</td>
+    <td>Google LLC</td>
+    <td>広告配信</td>
+    <td><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">リンク</a></td>
+  </tr>
+  <tr>
+    <td>Google Analytics for Firebase</td>
+    <td>Google LLC</td>
+    <td>利用状況分析・クラッシュレポート</td>
+    <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">リンク</a></td>
+  </tr>
+</table>
+<p>
+上記サービスはデータを米国等の国外サーバーで処理する場合があります（下記「9. データの国外移転」参照）。
 </p>
 
-<h2>6. プライバシーポリシーの変更</h2>
+<h2>6. 第三者への情報提供</h2>
 <p>
-本ポリシーは必要に応じて変更される場合があります。
+当開発者は、以下の場合を除き、取得した情報を第三者に提供しません。
+</p>
+<ul>
+  <li>ユーザーご本人の同意がある場合</li>
+  <li>法令に基づき開示が必要な場合（裁判所・捜査機関等からの適法な要請）</li>
+  <li>人の生命・身体・財産の保護のために必要であり、ご本人の同意を得ることが困難な場合</li>
+  <li>上記「5. 利用する第三者サービス」に記載したSDK提供事業者への提供（各社のポリシーに従い処理されます）</li>
+</ul>
+
+<h2>7. データの保持期間</h2>
+<p>
+取得した情報は、利用目的の達成に必要な期間のみ保持します。
+第三者SDKが収集するデータの保持期間については、各SDK提供事業者のプライバシーポリシーをご確認ください。
+当開発者が独自に取得・管理するデータは、お問い合わせ対応の完了後 1 年を目安に削除します。
 </p>
 
-<h2>7. お問い合わせ</h2>
+<h2>8. お客様の権利</h2>
 <p>
-Email: app@kapibara.net
+お客様は、当開発者が取得する情報に関して、以下の権利を有します。
+</p>
+<ul>
+  <li><strong>開示請求:</strong> 保有する個人情報の内容を確認する権利</li>
+  <li><strong>訂正・追加・削除請求:</strong> 不正確な個人情報の訂正または削除を求める権利</li>
+  <li><strong>利用停止・消去請求:</strong> 目的外利用や不正取得が認められる場合に利用停止・消去を求める権利</li>
+  <li><strong>第三者提供停止請求:</strong> 第三者への提供停止を求める権利</li>
+</ul>
+<p>
+これらの権利を行使される場合は、下記お問い合わせ窓口（<a href="mailto:app@kapibara.net">app@kapibara.net</a>）までご連絡ください。
+ご本人確認の上、法令の定める範囲内で対応いたします。
+なお、お問い合わせへの回答は通常 2〜3 営業日以内を目安とします。
 </p>
 
-<p>© 2026 kapibara</p>
+<h2>9. データの国外移転</h2>
+<p>
+本アプリが利用する第三者SDK（Google AdMob・Firebase 等）は、データを日本国外（主に米国）のサーバーで
+処理する場合があります。当開発者は、これらの事業者が適切なデータ保護水準を維持していることを
+確認した上で利用しています。詳細は各社のプライバシーポリシーをご参照ください。
+</p>
+
+<h2>10. 未成年者のご利用について</h2>
+<p>
+本アプリは 13 歳以上（EU 域内では 16 歳以上）のユーザーを対象としています。
+13 歳未満（EU 域内では 16 歳未満）のお子様は、保護者の同意なくして本アプリをご利用いただけません。
+13 歳未満のお子様からの個人情報を意図せず収集していることが判明した場合は、
+速やかに削除いたします。お気づきの場合は <a href="mailto:app@kapibara.net">app@kapibara.net</a> までご連絡ください。
+</p>
+
+<h2>11. 外部リンクについて</h2>
+<p>
+本アプリおよび本ページからリンクにより外部サイトへ移動した場合、
+移動先サイトで提供される情報・サービスについて当開発者は一切の責任を負いません。
+各サイトのプライバシーポリシーを個別にご確認ください。
+</p>
+
+<h2>12. プライバシーポリシーの変更</h2>
+<p>
+本ポリシーは、法令の改正・サービス内容の変更等に伴い、予告なく変更される場合があります。
+重要な変更を行う場合は、本アプリ内またはこのページ上で事前にお知らせします。
+変更後の本ポリシーは、本ページに掲載した時点から効力を生じます。
+定期的に本ページをご確認いただくことをお勧めします。
+</p>
+
+<h2>13. お問い合わせ</h2>
+<p>
+本ポリシーに関するご質問・個人情報に関するお問い合わせは、以下の窓口までご連絡ください。<br>
+Email: <a href="mailto:app@kapibara.net">app@kapibara.net</a><br>
+対応時間: 平日（営業日）9:00〜18:00（日本時間）<br>
+回答目安: 2〜3 営業日以内
+</p>
+
+<p>© <span id="year"></span> kapibara</p>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 
 </body>
 </html>
-
